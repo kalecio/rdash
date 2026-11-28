@@ -18,8 +18,8 @@ export function Footer() {
         </section>
         <section className={styles.footerSocial}>
           <h2>Social</h2>
-          <ul className={styles.footerSocialDesktop}><li><a href="https://www.instagram.com/r_dash_/">Instagram</a></li><li><a href="https://www.twitch.tv/r_dash_">Twitch</a></li><li><a href="https://www.youtube.com/@rdashrecife">YouTube</a></li></ul>
-          <ul className={styles.footerSocialMobile}><li><a href="https://www.instagram.com/r_dash_/">Instagram</a></li><li><a href="https://www.facebook.com/rdashrecife">Facebook</a></li><li><a href="https://www.youtube.com/@rdashrecife">YouTube</a></li></ul>
+          <ul className={styles.footerSocialDesktop}><li><a href="https://x.com/RDashFGC">X/Twitter</a></li><li><a href="https://bsky.app/profile/rdashfgc.bsky.social">Bluesky</a></li><li><a href="https://www.instagram.com/rdashfgc/">Instagram</a></li><li><a href="https://chat.whatsapp.com/EFAsr0EwRok30D3XTGp4vZ">WhatsApp</a></li><li><a href="https://discord.gg/s3cTPcxED7">Discord</a></li></ul>
+          <ul className={styles.footerSocialMobile}><li><a href="https://x.com/RDashFGC">X/Twitter</a></li><li><a href="https://bsky.app/profile/rdashfgc.bsky.social">Bluesky</a></li><li><a href="https://www.instagram.com/rdashfgc/">Instagram</a></li><li><a href="https://chat.whatsapp.com/EFAsr0EwRok30D3XTGp4vZ">WhatsApp</a></li><li><a href="https://discord.gg/s3cTPcxED7">Discord</a></li></ul>
         </section>
       </div>
       <div className={styles.footerMascot} aria-hidden="true">

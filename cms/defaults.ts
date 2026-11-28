@@ -13,7 +13,7 @@ export const defaultSite = {
     title: "Sobre nós", mobileTitle: "Sobre", sitemapTitle: "Sitemap", socialTitle: "Social",
     about: "A R-DASH é uma comunidade dedicada ao universo de Anime Fighters em Recife, Pernambuco — conectando jogadores, fortalecendo a cena local e criando experiências para quem vive a cultura competitiva dentro e fora do game.",
     links: [{ label: "Home", href: "/" }, { label: "Comunidade", href: "/comunidade" }, { label: "Eventos", href: "/eventos" }, { label: "Galeria", href: "/galeria" }],
-    social: [{ label: "Instagram", href: "https://www.instagram.com/r_dash_/" }, { label: "Facebook", href: "https://www.facebook.com/rdashrecife" }, { label: "Youtube", href: "https://www.youtube.com/@rdashrecife" }],
+    social: [{ label: "X/Twitter", href: "https://x.com/RDashFGC" }, { label: "Bluesky", href: "https://bsky.app/profile/rdashfgc.bsky.social" }, { label: "Instagram", href: "https://www.instagram.com/rdashfgc/" }, { label: "WhatsApp", href: "https://chat.whatsapp.com/EFAsr0EwRok30D3XTGp4vZ" }, { label: "Discord", href: "https://discord.gg/s3cTPcxED7" }],
   },
   theme: { background: "#881411", accent: "#e53935", dark: "#5f0808", card: "#c21d19", table: "#8f0c0c", tableHeader: "#e51313", text: "#ffffff", mutedText: "#ededed" },
 };
@@ -40,7 +40,7 @@ export const defaultCommunity = {
   whoTitle: "QUEM SOMOS?", whoText: "Somos uma comunidade Recifense focada em Anime Fighters. Temos encontros mensais com torneios e premiações.",
   whereTitle: "ONDE ESTAMOS?", whereText: "Nossos encontros variam de local, você pode saber mais acompanhando nossas redes sociais ou se juntando aos nossos grupos.",
   joinEnabled: true, joinTitle: "JUNTE-SE A NÓS", joinText: "Faça parte da nossa comunidade!",
-  links: [{ label: "Nosso Discord", href: "https://discord.com/" }, { label: "Nosso Grupo no WPP", href: "https://chat.whatsapp.com/" }],
+  links: [{ label: "Nosso Discord", href: "https://discord.gg/s3cTPcxED7" }, { label: "Nosso Grupo no WPP", href: "https://chat.whatsapp.com/EFAsr0EwRok30D3XTGp4vZ" }],
 };
 export const defaultEventsPage = {
   seoTitle: "Eventos e torneios de jogos de luta em Recife", seoDescription: "Confira os eventos, torneios e jogatinas da R-DASH em Recife. Participe dos encontros da FGC local e conheça outros jogadores de anime fighters.",
@@ -70,7 +70,7 @@ export const defaultEvents = [
     "date": "17/06/2026 às 19h",
     "location": "Centro de Convenções",
     "price": "Gratuito",
-    "href": "https://www.instagram.com/r_dash_/",
+    "href": "https://www.instagram.com/rdashfgc/",
     "order": 1,
     "published": true
   },
@@ -85,7 +85,7 @@ export const defaultEvents = [
     "date": "",
     "location": "",
     "price": "",
-    "href": "https://www.instagram.com/r_dash_/",
+    "href": "https://www.instagram.com/rdashfgc/",
     "order": 2,
     "published": true
   },
@@ -100,7 +100,7 @@ export const defaultEvents = [
     "date": "",
     "location": "",
     "price": "",
-    "href": "https://www.instagram.com/r_dash_/",
+    "href": "https://www.instagram.com/rdashfgc/",
     "order": 3,
     "published": true
   },
