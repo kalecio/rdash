@@ -80,7 +80,7 @@ export function normalizeSiteContent(source: ContentSources, mediaBase = ''): Si
     }
   }
 
-  const players = (source.players ?? defaults.defaultPlayers) as typeof defaults.defaultPlayers
+  const players = resolveUploads(source.players ?? defaults.defaultPlayers, mediaBase) as typeof defaults.defaultPlayers
   return {
     site: global('site', defaults.defaultSite),
     home: global('home', defaults.defaultHome),
@@ -92,7 +92,7 @@ export function normalizeSiteContent(source: ContentSources, mediaBase = ''): Si
     albums: resolveUploads(source.albums ?? defaults.defaultAlbums, mediaBase) as typeof defaults.defaultAlbums,
     news: resolveUploads(source.news ?? defaults.defaultNews, mediaBase) as typeof defaults.defaultNews,
     games: resolveUploads(source.games ?? defaults.defaultGames, mediaBase) as typeof defaults.defaultGames,
-    players: (resolveUploads(players, mediaBase) as typeof defaults.defaultPlayers).map((player, index) => ({ ...player, rank: index + 1 })),
+    players: players.map((player, index) => ({ ...player, rank: index + 1 })),
     assets,
     themeSettings,
   } as SiteContent
